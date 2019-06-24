@@ -1,4 +1,6 @@
-1. Varje användare har en eller flera bokhyllor
+1. Varje användare har en (eller flera bokhyllor)
+   - varje användare har följande 4 attribut; alias, mail-adress, förnamn och efternamn
+   - dessa 4 attribut utökas senare
 2. En användaren ska kunna lägga till böcker i sin bokhylla
 3. Varje bok har följande 4 attribut; titel, författare, sammanfattning, utlånad eller inte
      - varav titel, författare och 'utlånad eller inte' är obligatoriska
