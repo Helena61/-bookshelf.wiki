@@ -1,3 +1,6 @@
+Första ansatsen, vet inte hur man kan testa allt med 'Tests' -... nu vet jag lite ...
+
+
 1. I postman kan man trycka på 'Help' i menyn
 2. Välj 'Documentation'
 3. postman har lagt upp -> https://postman-echo.com/get 
@@ -67,6 +70,10 @@ Du kan skriva ut till konsolen (console) i test. exempelvis så kan du lägga ti
 console.log("Hej Kärleken")
 console.log("Statusen är = " + pm.response.code) 
 ```
+
+1. sen trycker du på 'Send' igen.
+2. för att du ska se konsolen så trycker du på 'View' och 'Show Postman Console'
+
 
 
 
