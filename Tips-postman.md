@@ -12,6 +12,7 @@ https://postman-echo.com/get?firstName=helena&lastName=Erlingsson
 Kör anropet i Postman:
 och servern skickar tillbaka (serverns 'response' )
 
+Du ska se följande i 'Body' ('Pretty' ska vara vald) 
 ```
 {
     "args": {
@@ -31,5 +32,25 @@ och servern skickar tillbaka (serverns 'response' )
     },
     "url": "https://postman-echo.com/get?firstName=helena&lastName=Erlingsson"
 }
+```
 
+***
+Vi förväntar oss att 'denna tjänst' alltid ska skicka tilblaka 'firstName' och 'lastName' 
+
+i testfliken kan följande stå:
+
+```
+pm.test("Status code is 200", function() {
+    pm.response.to.have.status(200);
+})
+
+// Här kan statuskoden vara något av ; 200,201 eller 202
+pm.test("Successful POST request", function () {
+   pm.expect(pm.response.code).to.be.oneOf([200, 201,202]);
+});
+   
+pm.test("Body matches string", function () {
+    pm.expect(pm.response.text()).to.include("firstName").to.include("lastName");
+    console.log("Hello");
+});
 ```
