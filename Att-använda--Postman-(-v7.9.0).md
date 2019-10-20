@@ -33,7 +33,7 @@ Du ska se följande i 'Body' ('Pretty' ska vara vald)
     "url": "https://postman-echo.com/get?firstName=helena&lastName=Erlingsson"
 }
 ```
-
+![postman-1](https://ia601503.us.archive.org/24/items/postman-2/Postman-1.png)
 ***
 Vi förväntar oss att 'denna tjänst' alltid ska skicka tilblaka 'firstName' och 'lastName' 
 
@@ -59,7 +59,7 @@ Det är  3 tester.
 2. status-koden får vara något av följande ; 200,201,202
 3. vi förväntar oss att 'firstName' och 'lastName' ska finns i responsen
 
-
+![Postman-2](https://archive.org/download/postman-2/postman-2.png)
 # Resurser:
 1. https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_HTTP-statuskoder 
 2. https://learning.getpostman.com/docs/postman/launching_postman/sending_the_first_request/
