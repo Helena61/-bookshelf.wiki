@@ -60,6 +60,17 @@ Det är  3 tester.
 3. vi förväntar oss att 'firstName' och 'lastName' ska finns i responsen
 
 ![Postman-2](https://archive.org/download/postman-2/postman-2.png)
+
+Du kan skriva ut till konsolen (console) i test. exempelvis så kan du lägga till
+
+```
+console.log("Hej Kärleken")
+console.log("Statusen är = " + pm.response.code) 
+```
+
+
+
+***
 # Resurser:
 1. https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_HTTP-statuskoder 
 2. https://learning.getpostman.com/docs/postman/launching_postman/sending_the_first_request/
