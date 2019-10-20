@@ -1,0 +1,35 @@
+1. I postman kan man trycka på 'Help' i menyn
+2. Välj 'Documentation'
+3. postman har lagt upp -> https://postman-echo.com/get 
+
+som du ser så står det 'echo', då kan jag välja skicka egna in parametrar såsom nedan efter '?'
+1. ?firstName=helena&lastName=Erlingsson
+
+Så anropet (din 'request')  kan se ut så här: 
+
+https://postman-echo.com/get?firstName=helena&lastName=Erlingsson
+
+Kör anropet i Postman:
+och servern skickar tillbaka (serverns 'response' )
+
+```
+{
+    "args": {
+        "firstName": "helena",
+        "lastName": "Erlingsson"
+    },
+    "headers": {
+        "x-forwarded-proto": "https",
+        "host": "postman-echo.com",
+        "accept": "*/*",
+        "accept-encoding": "gzip, deflate",
+        "cache-control": "no-cache",
+        "cookie": "sails.sid=s%3A7vYlNrH2wOXBtbgvXN8WICO5lcYO_Yty.3QLjKSOYmZ99%2BotMBLojphu4YwoNPXzML0BUm56OW7s",
+        "postman-token": "6a429524-f0f3-4355-983d-bd341a943f13",
+        "user-agent": "PostmanRuntime/7.18.0",
+        "x-forwarded-port": "443"
+    },
+    "url": "https://postman-echo.com/get?firstName=helena&lastName=Erlingsson"
+}
+
+```
