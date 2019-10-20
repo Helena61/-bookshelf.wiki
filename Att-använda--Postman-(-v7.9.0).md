@@ -63,3 +63,4 @@ Det är  3 tester.
 # Resurser:
 1. https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_HTTP-statuskoder 
 2. https://learning.getpostman.com/docs/postman/launching_postman/sending_the_first_request/
+3. https://learning.getpostman.com/docs/postman/scripts/intro_to_scripts/
