@@ -2,8 +2,8 @@
 2. Välj 'Documentation'
 3. postman har lagt upp -> https://postman-echo.com/get 
 
-som du ser så står det 'echo', då kan jag välja skicka egna in parametrar såsom nedan efter '?'
-1. ?firstName=helena&lastName=Erlingsson
+som du ser så står det 'echo', då kan jag välja skicka egna in parametrar såsom nedan efter '?' och man använder '&'-tecknet för att skilja mellan parametrarna, så du kan lägga till '&age=99' efter Erlingsson osv
+1. **?**firstName=helena**&**lastName=Erlingsson
 
 Så anropet (din 'request')  kan se ut så här: 
 
@@ -54,3 +54,7 @@ pm.test("Body matches string", function () {
     console.log("Hello");
 });
 ```
+Det är  3 tester.
+1. status-koden ska vara 200 
+2. status-koden får vara något av följande ; 200,201,202
+3. vi förväntar oss att 'firstName' och 'lastName' ska finns i responsen
