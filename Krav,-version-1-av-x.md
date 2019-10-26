@@ -9,3 +9,14 @@
 5. En användare ska kunna uppdatera attributen för en bok.
 6. En användare ska kunna visa alla böcker i sin bokhylla.
 7. En användare ska kunna visa alla utlånade böcker i sin bokhylla.
+
+***
+Tips från Mats ->  Boken kan ha dessa 'states.
+1. ej läst
+2. påbörjad
+3. läst klart
+
+
+kika vidare  på KB ( libriis och ?? ) kan man förstå hur deras informationsmodell ser ut ?
+
+***
