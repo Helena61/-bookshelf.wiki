@@ -4,6 +4,9 @@
 
 ## Select-statements
 
+### bookshelfs
+`SELECT * FROM bookshelf.book;`
+
 ## Stored Procedures
 
 ### SP ; owner_and_bookshelf_withBooks_filter_byMobile
