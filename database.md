@@ -22,4 +22,10 @@ END //
 DELIMITER ;
 ```
 
+## Call Stored Procedures
+
+### book_and_author_filtertag
+
+call bookshelf.book_and_author_filtertag('["Epikuros"]');
+
 ## Triggers
