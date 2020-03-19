@@ -90,6 +90,7 @@ result <p>
 
 ### Trigger: before_book_update
 
+```
 Trigger: before_book_update
               sql_mode: ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
 SQL Original Statement: CREATE DEFINER=`root`@`localhost` TRIGGER `before_book_update` BEFORE UPDATE ON `book` FOR EACH ROW BEGIN
@@ -99,3 +100,6 @@ SQL Original Statement: CREATE DEFINER=`root`@`localhost` TRIGGER `before_book_u
 	 title = OLD.title,
         changedat = NOW(); 
 END
+```
+***
+The triggers works like this :
