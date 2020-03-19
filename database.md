@@ -1,13 +1,19 @@
 # Tested with Mysql 8.0.18
 
+database is 'bookshelf' (wip)
+
 ## Reference Manual
 [manual](https://dev.mysql.com/doc/refman/8.0/en/)
+
 ## Mysql commands
 
 1. `mysql> show triggers; `
 2. `mysql> SHOW CREATE TRIGGER before_book_update\G`
 
 ###  Export and Import
+
+[mysqldump](https://dev.mysql.com/doc/refman/8.0/en/mysqldump.html)
+
 
 ## Select-statements
 
