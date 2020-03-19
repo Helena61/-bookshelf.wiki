@@ -9,36 +9,59 @@
 
 ## Stored Procedures
 
-### SP : owner_and_bookshelf_withBooks_filter_byMobile
+### authors_and_books_filter_byAuthorsName`
 
 ```
-DELIMITER //
-CREATE PROCEDURE owner_and_bookshelf_withBooks_filter_byMobile
-(IN phone CHAR(50))
+DELIMITER $$
+CREATE DEFINER=`root`@`localhost` PROCEDURE `authors_and_books_filter_byAuthorsName`(IN name CHAR(50))
+BEGIN
+  SELECT a.firstname, a.lastname, a.alias, b.title, b.language,b.onloan 
+  FROM book b,author a
+  WHERE b.fk_authorid=a.id and a.firstname=name;
+END$$
+DELIMITER ;
+```
+
+### book_and_author_filtertag 
+
+```
+DELIMITER $$
+CREATE DEFINER=`root`@`localhost` PROCEDURE `book_and_author_filtertag`(IN tag json)
+BEGIN
+  SELECT a.firstname, a.lastname, b.title, b.publisher,b.tags FROM book b, author a
+  WHERE JSON_CONTAINS(tags, tag)
+  AND b.fk_authorid=a.id;
+END$$
+DELIMITER ;
+```
+
+### owner_and_bookshelf_filter_byMobile
+
+```
+DELIMITER $$
+CREATE DEFINER=`root`@`localhost` PROCEDURE `owner_and_bookshelf_filter_byMobile`(IN phone CHAR(50))
+BEGIN
+  SELECT o.firstname,o.lastname, s.name 
+  FROM owner o, bookshelf s
+  WHERE  o.id=s.fk_ownerid and o.phone='0706582414';
+END$$
+DELIMITER ;
+```
+
+### owner_and_bookshelf_withBooks_filter_byMobile
+
+```
+DELIMITER $$
+CREATE DEFINER=`root`@`localhost` PROCEDURE `owner_and_bookshelf_withBooks_filter_byMobile`(IN phone CHAR(50))
 BEGIN
   SELECT o.firstname ,s.name,b.title 
   FROM bookshelf s, book b,owner o
   WHERE s.id = b.fk_bookshelfid
   AND o.id=s.fk_ownerid
   AND o.phone=phone;
-END //
+END$$
 DELIMITER ;
 ```
-
-### SP: book_and_author_filtertag
-
-```
-DELIMITER //
-CREATE PROCEDURE book_and_author_filtertag
-(IN tag json)
-BEGIN
-  SELECT a.firstname, a.lastname, b.title, b.publisher,b.tags FROM book b, author a
-  WHERE JSON_CONTAINS(tags, '["Epikuros"]')
-  AND b.fk_authorid=a.id;
-END //
-DELIMITER ;
-```
-
 ## Call Stored Procedures
 
 ### book_and_author_filtertag
