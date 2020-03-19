@@ -66,6 +66,11 @@ DELIMITER ;
 
 ### book_and_author_filtertag
 
-call bookshelf.book_and_author_filtertag('["Epikuros"]');
+`call bookshelf.book_and_author_filtertag('["Epikuros"]');`
+
+result <p>
+`# firstname, lastname, title, publisher, tags
+'Zygmunt', 'Bauman', 'Döden och odödligheten i det moderna samhället', 'Daidalos', '[\"Judith Adler\", \"Jean Briggs\", \"Robert Paine\", \"Anthony Giddens\", \"Epikuros\", \"Schopenhauer\"]' `
+ 
 
 ## Triggers
