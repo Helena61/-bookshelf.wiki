@@ -1,6 +1,10 @@
 # Tested with Mysql 8.0.18
 
-## Export and Import
+## Mysql commands
+
+1. `mysql> show triggers; `
+
+###  Export and Import
 
 ## Select-statements
 
