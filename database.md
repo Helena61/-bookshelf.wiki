@@ -1,5 +1,7 @@
 # Tested with Mysql 8.0.18
 
+## Reference Manual
+[manual](https://dev.mysql.com/doc/refman/8.0/en/)
 ## Mysql commands
 
 1. `mysql> show triggers; `
