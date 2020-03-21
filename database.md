@@ -14,6 +14,8 @@ database is 'bookshelf' (wip)
 
 [mysqldump](https://dev.mysql.com/doc/refman/8.0/en/mysqldump.html)
 
+## Insert-statements
+1. insert into author values(null,'Zygmunt',null,'Bauman',null,'1925-11-19','2017-01-09','Polish');
 
 ## Select-statements
 
