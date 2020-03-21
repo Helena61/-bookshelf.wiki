@@ -5,6 +5,10 @@ database is 'bookshelf' (wip)
 ## Reference Manual
 [manual](https://dev.mysql.com/doc/refman/8.0/en/)
 
+## Tables 
+
+[
+
 ## Mysql commands
 
 1. `mysql> show triggers; `
