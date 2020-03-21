@@ -19,8 +19,16 @@ database is 'bookshelf' (wip)
 
 ## Select-statements
 
-### bookshelfs
+### from books
+
+1. fetch all books that are onloan
+2. `select book.title from book where onloan=true;` 
+3. result = `Atomstationen `
+
+### from bookshelfs
 `SELECT * FROM bookshelf.book;`
+
+
 
 ## Stored Procedures
 
