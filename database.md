@@ -120,11 +120,12 @@ firstname, lastname, alias, title, language, onloan
 'Halldór', 'Gudjonsson', 'Halldór Kiljan Laxness', 'Sjálfsagdir hlutir', 'icelandic', '0'
 ```
 
-### owner_and_bookshelf_filter_byMobile('0706582414')
+### owner_and_bookshelf_filter_byMobile(mobilenumber)
 
 1. list all bookshelfs for owner with mobilenumber =0706582414 
 2. call owner_and_bookshelf_filter_byMobile('0706582414');
 
+result <p>
 ```
 'Ingimar', 'Erlingsson', 'Skönlitteratur'
 'Ingimar', 'Erlingsson', 'Självstudier ryska'
@@ -135,6 +136,22 @@ This user has 3 bookshelfs
 1. Skönlitteratur
 2. Självstudier ryska
 3. Sociologi
+
+### call owner_and_bookshelf_withBooks_filter_byMobile(mobilenumber);
+
+1. list all bookshelfs-with-bookes for owner with mobilenumber =0706582414
+2. call owner_and_bookshelf_withBooks_filter_byMobile('0706582414');
+
+```
+'Ingimar', 'Skönlitteratur', 'Atomstationen'
+'Ingimar', 'Skönlitteratur', 'Världens ljus och himlens skönhet'
+'Ingimar', 'Skönlitteratur', 'Fria män'
+'Ingimar', 'Skönlitteratur', 'Íslandsklukkan'
+'Ingimar', 'Skönlitteratur', 'Sjálfsagdir hlutir'
+'Ingimar', 'Skönlitteratur', 'livstidsmänniskan'
+'Ingimar', 'Självstudier ryska', 'Peter den Store'
+'Ingimar', 'Sociologi', 'Döden och odödligheten i det moderna samhället'
+```
 
 ## Triggers
 
