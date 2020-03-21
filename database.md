@@ -17,16 +17,16 @@ database is 'bookshelf' (wip)
 ## Insert-statements
 1. insert into author values(null,'Zygmunt',null,'Bauman',null,'1925-11-19','2017-01-09','Polish');
 
-## Select-statements
+## Select-statements ( database is 'bookshelf') 
 
-### from books
+### from book
+
+`SELECT * FROM bookshelf.book;` or `SELECT * FROM book;`
 
 1. fetch all books that are onloan
 2. `select book.title from book where onloan=true;` 
 3. result = `Atomstationen `
 
-### from bookshelfs
-`SELECT * FROM bookshelf.book;`
 
 
 
