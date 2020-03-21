@@ -78,13 +78,28 @@ DELIMITER ;
 ## Call Stored Procedures
 
 ### book_and_author_filtertag
+1. 'Epikuros' 
+2. The book 'Döden och odödligheten i det moderna samhället' has the tag 'Epikuros' <p>
+3. mysql > `call bookshelf.book_and_author_filtertag('["Epikuros"]');`
 
-`call bookshelf.book_and_author_filtertag('["Epikuros"]');`
-
-result <p>
+result, returns the book with tags (and the author)  <p>
 `# firstname, lastname, title, publisher, tags
 'Zygmunt', 'Bauman', 'Döden och odödligheten i det moderna samhället', 'Daidalos', '[\"Judith Adler\", \"Jean Briggs\", \"Robert Paine\", \"Anthony Giddens\", \"Epikuros\", \"Schopenhauer\"]' `
  
+### bookshelf.authors_and_books_filter_byAuthorsName
+1. search for author = 'Halldór' ( as in Halldor Laxness )
+2. call bookshelf.authors_and_books_filter_byAuthorsName('Halldór');
+
+result <p>
+
+``
+firstname, lastname, alias, title, language, onloan
+'Halldór', 'Gudjonsson', 'Halldór Kiljan Laxness', 'Världens ljus och himlens skönhet', 'swedish', '0'
+'Halldór', 'Gudjonsson', 'Halldór Kiljan Laxness', 'Fria män', 'swedish', '0'
+'Halldór', 'Gudjonsson', 'Halldór Kiljan Laxness', 'Íslandsklukkan', 'icelandic', '0'
+'Halldór', 'Gudjonsson', 'Halldór Kiljan Laxness', 'Sjálfsagdir hlutir', 'icelandic', '0'
+```
+
 
 ## Triggers
 
