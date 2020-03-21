@@ -92,7 +92,7 @@ result, returns the book with tags (and the author)  <p>
 
 result <p>
 
-``
+```
 firstname, lastname, alias, title, language, onloan
 'Halldór', 'Gudjonsson', 'Halldór Kiljan Laxness', 'Världens ljus och himlens skönhet', 'swedish', '0'
 'Halldór', 'Gudjonsson', 'Halldór Kiljan Laxness', 'Fria män', 'swedish', '0'
