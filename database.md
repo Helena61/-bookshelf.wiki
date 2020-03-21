@@ -27,6 +27,15 @@ database is 'bookshelf' (wip)
 2. `select book.title from book where onloan=true;` 
 3. result = `Atomstationen `
 
+### from bookshelf (every owner can have x number of bookshelfs)
+
+call owner_and_bookshelf_filter_byMobile('0706582414');
+
+```
+'Ingimar', 'Erlingsson', 'Skönlitteratur'
+'Ingimar', 'Erlingsson', 'Självstudier ryska'
+'Ingimar', 'Erlingsson', 'Sociologi'
+```
 
 
 
@@ -97,7 +106,7 @@ result, returns the book with tags (and the author)  <p>
 'Zygmunt', 'Bauman', 'Döden och odödligheten i det moderna samhället', 'Daidalos', '[\"Judith Adler\", \"Jean Briggs\", \"Robert Paine\", \"Anthony Giddens\", \"Epikuros\", \"Schopenhauer\"]' `
  
 ### bookshelf.authors_and_books_filter_byAuthorsName
-1. search for author = 'Halldór' ( as in Halldor Laxness )
+1. search for author = 'Halldór' (as in Halldor Laxness)
 2. call bookshelf.authors_and_books_filter_byAuthorsName('Halldór');
 
 result <p>
@@ -110,6 +119,21 @@ firstname, lastname, alias, title, language, onloan
 'Halldór', 'Gudjonsson', 'Halldór Kiljan Laxness', 'Sjálfsagdir hlutir', 'icelandic', '0'
 ```
 
+###
+
+1. list all bookshelfs for owner with mobilenumber =0706582414 
+2. call owner_and_bookshelf_filter_byMobile('0706582414');
+
+```
+'Ingimar', 'Erlingsson', 'Skönlitteratur'
+'Ingimar', 'Erlingsson', 'Självstudier ryska'
+'Ingimar', 'Erlingsson', 'Sociologi'
+```
+
+This user has 3 bookshelfs 
+1. Skönlitteratur
+2. Självstudier ryska
+3. Sociologi
 
 ## Triggers
 
