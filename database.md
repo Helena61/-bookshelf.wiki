@@ -96,8 +96,8 @@ DELIMITER ;
 ```
 ## Call Stored Procedures
 
-### book_and_author_filtertag
-1. 'Epikuros' 
+### book_and_author_filtertag('["tag"]')
+1. tag='Epikuros' 
 2. The book 'Döden och odödligheten i det moderna samhället' has the tag 'Epikuros' <p>
 3. mysql > `call bookshelf.book_and_author_filtertag('["Epikuros"]');`
 
@@ -105,7 +105,8 @@ result, returns the book with tags (and the author)  <p>
 `# firstname, lastname, title, publisher, tags
 'Zygmunt', 'Bauman', 'Döden och odödligheten i det moderna samhället', 'Daidalos', '[\"Judith Adler\", \"Jean Briggs\", \"Robert Paine\", \"Anthony Giddens\", \"Epikuros\", \"Schopenhauer\"]' `
  
-### bookshelf.authors_and_books_filter_byAuthorsName
+### bookshelf.authors_and_books_filter_byAuthorsName(author)
+
 1. search for author = 'Halldór' (as in Halldor Laxness)
 2. call bookshelf.authors_and_books_filter_byAuthorsName('Halldór');
 
@@ -119,7 +120,7 @@ firstname, lastname, alias, title, language, onloan
 'Halldór', 'Gudjonsson', 'Halldór Kiljan Laxness', 'Sjálfsagdir hlutir', 'icelandic', '0'
 ```
 
-###
+### owner_and_bookshelf_filter_byMobile('0706582414')
 
 1. list all bookshelfs for owner with mobilenumber =0706582414 
 2. call owner_and_bookshelf_filter_byMobile('0706582414');
