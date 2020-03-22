@@ -40,6 +40,17 @@ call owner_and_bookshelf_filter_byMobile('0706582414');
 'Ingimar', 'Erlingsson', 'Sociologi'
 ```
 
+# View
+
+```
+
+CREATE VIEW Book_and_Author AS
+SELECT *  
+FROM book b , author a , bookshelf bshelf 
+WHERE  b.fk_authorid=a.id
+AND b.fk_bookshelfid=bshelf.id;
+
+``` 
 
 
 ## Stored Procedures
