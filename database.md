@@ -63,6 +63,14 @@ CREATE VIEW [dbo].[bookshelf_books]
 ``` 
 ## Stored Procedures
 
+### SQL Server SP
+
+```
+declare @countBooks int
+execute [spCountBooks] @countBooks OUTPUT
+print @countBooks
+```
+
 ### authors_and_books_filter_byAuthorsName`
 
 ```
