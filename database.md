@@ -42,6 +42,8 @@ call owner_and_bookshelf_filter_byMobile('0706582414');
 
 # View
 
+
+## [] DONE
 ```
 
 CREATE VIEW Book_and_Author AS
@@ -52,7 +54,13 @@ AND b.fk_bookshelfid=bshelf.id;
 
 ``` 
 
+## bookshelf and books [x]DONE
 
+``` 
+CREATE VIEW [dbo].[bookshelf_books]
+	AS SELECT bookshelf.bookshelfName, book.title 
+	FROM bookshelf,book where book.fkBookshelfId=bookshelf.bookshelfId;
+``` 
 ## Stored Procedures
 
 ### authors_and_books_filter_byAuthorsName`
