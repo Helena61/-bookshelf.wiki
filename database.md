@@ -66,6 +66,17 @@ CREATE VIEW [dbo].[bookshelf_books]
 ### SQL Server SP
 
 ```
+CREATE PROCEDURE [dbo].[spCountBooks]
+	@TotalCount int OUTPUT
+AS
+BEGIN
+	SELECT @TotalCount=COUNT(*)FROM book;
+END
+
+```
+
+call
+```
 declare @countBooks int
 execute [spCountBooks] @countBooks OUTPUT
 print @countBooks
