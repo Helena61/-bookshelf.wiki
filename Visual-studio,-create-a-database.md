@@ -19,3 +19,36 @@
 6. -> right-click on 'Tables' -> Create your first table.
 
 
+## Connection
+
+```
+ public partial class frmTitle : Form
+    {
+        System.Data.SqlClient.SqlConnection sqlConnection;
+
+        public frmTitle()
+        {
+            InitializeComponent();
+        }
+
+        private void frmTitle_Load(object sender, EventArgs e)
+        {
+
+            // Connection object, jag vet inte om detta fungerar - Udemy använder en Accessdatabas. Section 3, Lesson 21
+            var connString = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\UdemyBooks.mdf;Integrated Security=True";
+            
+            sqlConnection = new System.Data.SqlClient.SqlConnection();
+            sqlConnection.ConnectionString = connString;
+            sqlConnection.Open();
+            txtCon.Text = sqlConnection.State.ToString();
+            Thread.Sleep(10000);
+            sqlConnection.Close();
+            txtCon.Text = sqlConnection.State.ToString();
+            /* Thread.Sleep(10000);
+            sqlConnection.Dispose();
+            txtCon.Text = sqlConnection.State.ToString();
+            */
+        }
+    }
+```
+
