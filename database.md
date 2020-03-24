@@ -1,6 +1,10 @@
 #
 ![The bookshelf-database](https://github.com/Helena61/-bookshelf/blob/master/documentation/images/booshelf_database.png)
 
+
+## Author.
+- add gender : 'man', 'woman', 'n/a'
+
 # Tested with Mysql 8.0.18
 
 database is 'bookshelf' (wip)
