@@ -51,4 +51,13 @@
         }
     }
 ```
+## Count
 
+```
+SqlCommand titlesCountCommand;
+
+// test, hur visar man count ?
+titlesCountCommand = new SqlCommand("Select count(*) from titles", sqlConnection);
+Int32 count = (Int32)titlesCountCommand.ExecuteScalar();
+txtCountTitles.Text = Convert.ToString(count);
+```
