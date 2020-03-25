@@ -53,6 +53,7 @@
 ```
 ## Count
 
+Variant 1 <p>
 ```
 SqlCommand titlesCountCommand;
 
@@ -60,4 +61,10 @@ SqlCommand titlesCountCommand;
 titlesCountCommand = new SqlCommand("Select count(*) from titles", sqlConnection);
 Int32 count = (Int32)titlesCountCommand.ExecuteScalar();
 txtCountTitles.Text = Convert.ToString(count);
+```
+
+Variant 2 <p>
+```
+titlesManager = (CurrencyManager)BindingContext[titlesTable];
+txtCountTitles.Text = Convert.ToString(titlesManager.Count);
 ```
