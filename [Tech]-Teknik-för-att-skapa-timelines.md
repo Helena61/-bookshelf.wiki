@@ -51,6 +51,6 @@ shinyApp(ui = ui, server = server)
 
 ### R, read a csv-file into a data.frame
 
-1. https://www.datacamp.com/community/tutorials/r-data-import-tutorial
+1. https://www.datacamp.com/community/tutorials/r-data-import-tutorial ( list of -> https://www.kdnuggets.com/datasets/index.html) 
 
 ### R, publish to a static html-file
