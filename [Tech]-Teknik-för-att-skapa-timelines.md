@@ -4,6 +4,7 @@
 1. https://www.rdocumentation.org/packages/timelineS/versions/0.1.1
 2. https://daattali.com/shiny/timevis-demo/ 
 
+### timevis
 ```
 install.packages("timevis")
 library(timevis)
@@ -18,3 +19,5 @@ data <- data.frame(
 data
 timevis(data)
 ```
+
+https://daattali.com/shiny/timevis-demo/
