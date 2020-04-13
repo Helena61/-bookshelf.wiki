@@ -48,3 +48,7 @@ server <- function(input, output, session) {
 shinyApp(ui = ui, server = server)
 
 ```
+
+### R, read a csv-file into a data.frame
+
+### R, publish to a static html-file
