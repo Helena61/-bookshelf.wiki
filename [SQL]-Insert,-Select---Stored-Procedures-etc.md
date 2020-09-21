@@ -1,0 +1,1 @@
+https://github.com/Helena61/-bookshelf/wiki/database---prototype-in-C%23-Winforms#insert-statements
