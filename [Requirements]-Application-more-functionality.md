@@ -1,8 +1,9 @@
 # database
 
-add gender to the author. Possibility for Statistics
+1. Possibility for Statistics -> add gender to the author.
+2. add 'picture' for author 
 
-# applikation
+# Application
 
 1. timeline for authors.
 2. timeline for content in the book 
