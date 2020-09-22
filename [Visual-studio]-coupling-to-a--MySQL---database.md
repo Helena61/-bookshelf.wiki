@@ -9,7 +9,7 @@
 
 Here `name` = `Bookshelf.Properties.Settings.Setting`
 ```
- static string dbConnection = ConfigurationManager.ConnectionStrings["Bookshelf.Properties.Settings.Setting"].ConnectionString;
+        static string dbConnection = ConfigurationManager.ConnectionStrings["Bookshelf.Properties.Settings.Setting"].ConnectionString;
         MySqlConnection conn = new MySqlConnection(dbConnection);
 
         MySqlCommand typeCommand;
