@@ -17,9 +17,10 @@ Tips från Mats ->  Boken kan ha dessa 'states'/'tillstånd'.
 3. läst klart
 
 ***
-1.. ISBN, finns det en central tjänst för att hämta information ?
+1. ISBN, finns det en central tjänst för att hämta information ?
 
 ***
-1. kika vidare  på KB ( libriis och ?? ) kan man förstå hur deras informationsmodell ser ut ?
+
+1. Kika vidare  på KB ( libriis och ?? ) kan man förstå hur deras informationsmodell ser ut ?
 
 ***
