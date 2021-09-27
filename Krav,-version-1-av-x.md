@@ -11,11 +11,13 @@
 7. En användare ska kunna visa alla utlånade böcker i sin bokhylla.
 
 ***
-Tips från Mats ->  Boken kan ha dessa 'states.
+Tips från Mats ->  Boken kan ha dessa 'states'/'tillstånd'.
 1. ej läst
 2. påbörjad
 3. läst klart
 
+***
+. ISBN, finns det en central tjänst för att hämta information ?
 
 kika vidare  på KB ( libriis och ?? ) kan man förstå hur deras informationsmodell ser ut ?
 
