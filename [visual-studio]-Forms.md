@@ -7,9 +7,10 @@
 ![Books](https://github.com/Helena61/-bookshelf/blob/master/images/Form-1.PNG)
 
 ### Lacking functionality in the form.
-1. 2 - Radiobutton; default - book is not on loan - ability to toggle between 'on loan'/'not on loan'
+1. Using 2-Radiobutton; default - book is not on loan - ability to toggle between 'on loan'/'not on loan'
 2. linking Book to Author
-3. 
+3. Support for tags, ability to tag
+4. Field 'read or not' -> Use a drop-down-menu
 
 # Handling Authors
 
