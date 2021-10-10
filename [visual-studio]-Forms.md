@@ -21,3 +21,10 @@
 
 
 # Search
+
+0. show all books , paging by default 10
+1. show all books on-loan
+2. show all books by author
+3. show all books that have been read
+4. show all books that have NOT been read
+5. show all books that you have started to read
