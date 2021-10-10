@@ -26,3 +26,8 @@ mysql-js> \connect user@example.com?connect-timeout=20000
 
 1. \connect root@localhost?connect-timeout=20000
 2. \connect --mysql root@localhost?connect-timeout=20000 (psw, ingimar)
+
+
+mysql-js> shell.connect( {scheme:'mysqlx', user:'user', host:'localhost', port:33060} )
+
+ shell.connect( {scheme:'bookshelf', user:'root', host:'localhost', port:33060} )
