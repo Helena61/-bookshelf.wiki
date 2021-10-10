@@ -1,3 +1,9 @@
+# Mysql -Server, which port?
+- C:\Program Files\MySQL\MySQL Server 8.0 
+http://www.techbrothersit.com/2018/11/how-to-find-on-which-port-mysql-server.html 
+
+"C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe" --defaults-file=
+
 # MySQL Shell 8.0.21
 
 ## shell.status()
@@ -19,4 +25,4 @@ mysql-js> \connect user@example.com?connect-timeout=20000
 ```
 
 1. \connect root@localhost?connect-timeout=20000
-2. 
+2. \connect --mysql root@localhost?connect-timeout=20000 (psw, ingimar)
